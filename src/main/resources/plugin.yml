@@ -1,0 +1,15 @@
+name: PotionLimits
+version: ${project.version}
+main: com.zitemaker.potionlimits.PotionLimitsPlugin
+api-version: '1.21'
+author: Zitemaker
+softdepend: [PvPManager]
+commands:
+  potionlimits:
+    description: Reload PotionLimits configuration.
+    usage: /<command> reload
+    permission: potionlimits.reload
+permissions:
+  potionlimits.reload:
+    description: Allows reloading PotionLimits.
+    default: op

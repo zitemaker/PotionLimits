@@ -1,0 +1,10 @@
+duration-caps:
+  # list of effects: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
+  potion:
+    SLOW_FALLING: 3
+  splash_potion:
+    SLOW_FALLING: 3
+  lingering_potion:
+    SLOW_FALLING: 3
+  tipped_arrow:
+    SLOW_FALLING: 3
